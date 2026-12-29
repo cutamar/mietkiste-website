@@ -289,7 +289,7 @@ home_body = f"""
     </div>
     <div class="grid-2" style="margin-top:32px">
       <div class="card">
-        <div class="icon">{ICON['sofa']}</div>
+        <div class="device-photo"><img src="/assets/puzzi.jpg" alt="Teppich- und Polsterreiniger Kärcher Puzzi 8/1" width="800" height="600" loading="lazy"></div>
         <h3>Reinigen: Teppich- &amp; Polsterreiniger</h3>
         <ul>
           <li>Sofa, Sessel, Stühle und Matratzen</li>
@@ -301,7 +301,7 @@ home_body = f"""
         <a class="btn btn-primary" href="/teppichreiniger-mieten/">Details &amp; Preise</a>
       </div>
       <div class="card">
-        <div class="icon y">{ICON['drop']}</div>
+        <div class="device-photo"><img src="/assets/bautrockner.jpg" alt="Bautrockner und Luftentfeuchter Ayce 60 L" width="800" height="600" loading="lazy"></div>
         <h3>Trocknen: Bautrockner &amp; Luftentfeuchter</h3>
         <ul>
           <li>Wasserschaden und nasse Keller</li>
@@ -401,7 +401,8 @@ PUZZI_FAQ = [
 
 puzzi_body = f"""
 <section class="page-hero">
-  <div class="wrap">
+  <div class="wrap split device-hero">
+    <div>
     <div class="breadcrumb"><a href="/">Mietkiste</a> › Teppichreiniger mieten</div>
     <h1>Teppich- &amp; Polsterreiniger mieten in Brugg</h1>
     <p class="lead">Kärcher Puzzi mieten statt kaufen: Mit dem professionellen Waschsauger (Sprühextraktionsgerät) reinigst du Sofa, Teppich, Matratze und Autositze in der Tiefe. Das Gerät sprüht Reinigungswasser in den Stoff und saugt das Schmutzwasser direkt wieder ab. Abholung in Brugg oder Lieferung nach {TOWNS}.</p>
@@ -409,6 +410,8 @@ puzzi_body = f"""
       <a class="btn btn-wa" href="{wa('Hallo Mietkiste, ich möchte den Teppich- und Polsterreiniger mieten. Datum:')}">{ICON['wa']}Verfügbarkeit anfragen</a>
       <a class="btn btn-ghost" href="#preise">Preise</a>
     </div>
+    </div>
+    <div class="device-photo"><img src="/assets/puzzi.jpg" alt="Teppich- und Polsterreiniger Kärcher Puzzi 8/1" width="800" height="600"></div>
   </div>
 </section>
 
@@ -490,7 +493,8 @@ DRYER_FAQ = [
 
 dryer_body = f"""
 <section class="page-hero">
-  <div class="wrap">
+  <div class="wrap split device-hero">
+    <div>
     <div class="breadcrumb"><a href="/">Mietkiste</a> › Bautrockner mieten</div>
     <h1>Bautrockner &amp; Luftentfeuchter mieten in Brugg</h1>
     <p class="lead">Bautrockner, Luftentfeuchter oder Raumentfeuchter mieten: Unser Industrie-Kondenstrockner entfeuchtet bis zu 60 Liter pro Tag. Für Wasserschäden, nasse Keller, Renovationen und Neubauten. Abholung in Brugg oder Lieferung nach {TOWNS}, mit Quittung für die Versicherung.</p>
@@ -498,6 +502,8 @@ dryer_body = f"""
       <a class="btn btn-wa" href="{wa('Hallo Mietkiste, ich brauche einen Bautrockner. Ab wann und für wie lange:')}">{ICON['wa']}Verfügbarkeit anfragen</a>
       <a class="btn btn-ghost" href="#preise">Preise</a>
     </div>
+    </div>
+    <div class="device-photo"><img src="/assets/bautrockner.jpg" alt="Bautrockner und Luftentfeuchter Ayce 60 L" width="800" height="600"></div>
   </div>
 </section>
 

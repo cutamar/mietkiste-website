@@ -87,6 +87,13 @@ p { margin: 0 0 1em; }
 
 .step-num { width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-weight: 800; display: grid; place-items: center; margin-bottom: 12px; }
 
+/* Device photos */
+.device-photo { background: #fff; border-radius: var(--radius); overflow: hidden; }
+.device-photo img { display: block; width: 100%; height: auto; }
+.card .device-photo { max-width: 340px; margin: 0 auto 16px; }
+.device-hero { align-items: center; }
+.device-hero .device-photo { padding: 16px; box-shadow: var(--shadow); }
+
 /* Tables */
 .table { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .table th, .table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
